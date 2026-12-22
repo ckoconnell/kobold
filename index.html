@@ -1,0 +1,1119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chris O'Connell — Science Media Producer Portfolio for KoBold Metals</title>
+  <meta name="description" content="Tailored Science Media Producer portfolio, scientific 3D visual proof, business-first content strategy, and interactive multilingual media demos for KoBold Metals." />
+
+  <!-- Social / Link Preview Cards (LinkedIn, Slack, Email) -->
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ckoconnell.github.io/kobold/" />
+  <meta property="og:title" content="Chris O'Connell — Science Media Producer Portfolio for KoBold Metals" />
+  <meta property="og:description" content="Custom 2-act spec explainer film, interactive CAD & multilingual graphics lab, and business-first media strategy built for KoBold Metals." />
+  <meta property="og:image" content="https://ckoconnell.github.io/kobold/assets/renders/hero_poster_core.jpg" />
+  <meta property="og:image:width" content="1920" />
+  <meta property="og:image:height" content="1080" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Chris O'Connell — Science Media Producer Portfolio for KoBold Metals" />
+  <meta name="twitter:description" content="Custom 2-act spec explainer film, interactive CAD & multilingual graphics lab, and business-first media strategy built for KoBold Metals." />
+  <meta name="twitter:image" content="https://ckoconnell.github.io/kobold/assets/renders/hero_poster_core.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./css/styles.css" />
+  <script defer src="./js/ograf-hud.js"></script>
+  <script defer src="./js/ograf-cad.js"></script>
+  <script defer src="./js/interactive-map.js"></script>
+  <script defer src="./js/app.js"></script>
+</head>
+<body>
+
+  <!-- ======================================================================
+       STICKY HEADER
+       ====================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-mark">
+        <span class="accent-dot"></span>
+        <span>Chris O'Connell</span>
+        <span class="muted">// KoBold Metals</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#video-showcase">01 Video</a>
+        <a href="#strategy">02 Strategy</a>
+        <a href="#ograf-demo">03 Interactive Lab</a>
+        <a href="#cycles-suite">04 Visual Reel</a>
+        <a href="#track-record">05 Track Record</a>
+        <a href="#contact" class="nav-cta">Resume &amp; Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ====================================================================
+         BAND 1: HERO & ACT 1 TECHNICAL/SCIENCE PROOF (OBSIDIAN DARK)
+         ==================================================================== -->
+    <section id="video-showcase" class="band band-dark hero-band">
+      <div class="hero-geo-backdrop" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-header">
+          <div>
+            <div class="eyebrow">Application Dossier · Science Media Producer</div>
+            <h1 class="display-h1">Turning complex science into <em class="serif-em">clear, lasting</em> stories.</h1>
+            <p class="lead">
+              Welcome—and thank you for taking the time to review my analysis and vision for KoBold
+              Metals. My background spans media production, brand storytelling, editorial leadership,
+              and extensive field production. Studying KoBold through that lens has been fascinating,
+              and the opportunity to help elevate the brand's public stature is genuinely exciting.
+            </p>
+          </div>
+          <div class="hero-meta-strip">
+            <span class="meta-pill">Brand &amp; Thought Leadership Proposal</span>
+          </div>
+        </div>
+
+        <div class="video-shell">
+          <div class="video-stage">
+            <video id="heroVideo" controls playsinline preload="metadata" poster="./assets/renders/hero_poster_core.jpg?v=2" style="display:none;">
+              <source src="./assets/clips/kobold_teaser_preview.mp4?v=7" type="video/mp4" />
+            </video>
+            <!-- Muted 12s Living Preview Montage (plays automatically on load; seamlessly swaps to full film with audio on Play!) -->
+            <video id="heroPreviewLoop" class="video-poster" autoplay muted loop playsinline preload="auto" poster="./assets/renders/hero_poster_core.jpg?v=2">
+              <source src="./assets/clips/hero_living_preview.mp4?v=2" type="video/mp4" />
+            </video>
+
+            <div id="videoOverlay" class="video-overlay-cta">
+              <button id="heroPlayBtn" class="play-ring" aria-label="Play Unified 2-Act Portfolio Video">
+                <svg viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20" /></svg>
+              </button>
+              <div id="videoStatusTag" class="video-status-tag">
+                PLAY FULL FILM WITH AUDIO · ACT 01 CREATIVE VISION → ACT 02 CONTENT &amp; BRAND STRATEGY
+              </div>
+            </div>
+          </div>
+
+          <div class="chapter-bar chapter-bar-2" role="tablist" aria-label="Video Acts">
+            <button class="chapter-btn active" data-chapter="act1">
+              <span class="chapter-code">Act 01 · 0:00</span>
+              <span class="chapter-title">Creative Vision</span>
+              <span class="chapter-desc">Translating KoBold's geology, hardware &amp; models into broadcast visuals</span>
+            </button>
+            <button class="chapter-btn" data-chapter="act2">
+              <span class="chapter-code">Act 02 · 1:06 · Skip Ahead →</span>
+              <span class="chapter-title">Content &amp; Brand Strategy</span>
+              <span class="chapter-desc">Business goals, anti-silo peer voices, global ops &amp; long-term brand scale</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         BAND 2: BUSINESS-FIRST STRATEGY & ANTI-SILO SCIENCE BRIDGE (#F4F7FA)
+         (Consistent light palette throughout — zero jarring dark blocks!)
+         ==================================================================== -->
+    <section id="strategy" class="band band-cool">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">02 / Producer Strategy &amp; Business Alignment</div>
+            <h2 class="section-h2">
+              First, align with the business.<br />
+              <em class="serif-em">Then build the storytelling engine.</em>
+            </h2>
+            <p class="lead">
+              KoBold already has a strong foundation: legitimately impactful technology backed by a
+              remarkably deep multidisciplinary team. The real opportunity goes beyond traditional
+              marketing—leveraging that expertise to contribute useful, intellectually honest insight
+              to the industry and position KoBold as a global leader in mining technology, execution,
+              and responsible community engagement.
+            </p>
+          </div>
+          <button type="button" id="jumpAct2Btn" class="btn">▶ Watch Act 02 in Hero Player</button>
+        </div>
+
+        <!-- 5-Phase Business-First Rollout (Stepped Mineral Color Progression) -->
+        <div class="roadmap-grid">
+          <article class="roadmap-step step-1">
+            <div class="roadmap-head-row">
+              <span class="v3-icon-badge step-1" aria-hidden="true">
+                <svg viewBox="0 0 40 40">
+                  <path d="M20 7 L31 11.5 V20.5 C31 27 26.2 31.8 20 34 C13.8 31.8 9 27 9 20.5 V11.5 Z" fill="none" stroke="#1E3A8A" stroke-width="2.1" stroke-linejoin="round"/>
+                  <path d="M15.2 20.5 L18.5 23.8 L25.2 16.8" fill="none" stroke="#2563EB" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <div class="roadmap-num">Phase 01 · Alignment</div>
+            </div>
+            <h3>Business Model &amp; Guardrails</h3>
+            <p>
+              Get crystal clear on where KoBold is today, where it is heading, commercial
+              priorities, legal or jurisdictional disclosure limits across operating countries,
+              embargoed timelines, and cornerstone events.
+            </p>
+          </article>
+
+          <article class="roadmap-step step-2">
+            <div class="roadmap-head-row">
+              <span class="v3-icon-badge step-2" aria-hidden="true">
+                <svg viewBox="0 0 40 40">
+                  <circle cx="20" cy="14" r="4.2" fill="#0369A1"/>
+                  <path d="M12.5 26.5 C12.5 22 15.8 19.5 20 19.5 C24.2 19.5 27.5 22 27.5 26.5" fill="none" stroke="#0369A1" stroke-width="2.1" stroke-linecap="round"/>
+                  <circle cx="10.5" cy="16.5" r="2.8" fill="#0EA5E9"/>
+                  <circle cx="29.5" cy="16.5" r="2.8" fill="#0EA5E9"/>
+                  <ellipse cx="20" cy="20" rx="16.5" ry="11.5" fill="none" stroke="rgba(2,132,199,0.45)" stroke-width="1.5" stroke-dasharray="3 3"/>
+                </svg>
+              </span>
+              <div class="roadmap-num">Phase 02 · Integration</div>
+            </div>
+            <h3>Team &amp; Global Ops Onboarding</h3>
+            <p>
+              Embed with KoBold's design and communications teams to understand internal strengths,
+              global workflows across regions, and exactly where trusted external contractors should
+              fill production gaps.
+            </p>
+          </article>
+
+          <article class="roadmap-step step-3">
+            <div class="roadmap-head-row">
+              <span class="v3-icon-badge step-3" aria-hidden="true">
+                <svg viewBox="0 0 40 40">
+                  <rect x="9"    y="16"   width="3.2" height="8"  rx="1.6" fill="#0F2D52"/>
+                  <rect x="14.5" y="11"   width="3.2" height="18" rx="1.6" fill="#0284C7"/>
+                  <rect x="20"   y="8"    width="3.2" height="24" rx="1.6" fill="#0D9488"/>
+                  <rect x="25.5" y="12.5" width="3.2" height="15" rx="1.6" fill="#14B8A6"/>
+                  <rect x="31"   y="16.5" width="3.2" height="7"  rx="1.6" fill="#0F2D52"/>
+                </svg>
+              </span>
+              <div class="roadmap-num">Phase 03 · Discovery</div>
+            </div>
+            <h3>Stakeholders &amp; Cross-Disciplinary Voices</h3>
+            <p>
+              Meet product leads, directors, and technical teams to map who shines on camera vs.
+              deep technical clarity—and pair specialists across disciplines in conversation with
+              each other so authentic expertise drives the story.
+            </p>
+          </article>
+
+          <article class="roadmap-step step-4">
+            <div class="roadmap-head-row">
+              <span class="v3-icon-badge step-4" aria-hidden="true">
+                <svg viewBox="0 0 40 40">
+                  <polygon points="20,8 30.5,14 30.5,26 20,32 9.5,26 9.5,14" fill="none" stroke="#065F46" stroke-width="2" stroke-linejoin="round"/>
+                  <path d="M9.5,14 L20,20 L30.5,14 M20,20 V32" fill="none" stroke="#10B981" stroke-width="1.9"/>
+                  <circle cx="20" cy="20" r="2.7" fill="#0D9488"/>
+                </svg>
+              </span>
+              <div class="roadmap-num">Phase 04 · Momentum</div>
+            </div>
+            <h3>Audit Assets &amp; Field Capture</h3>
+            <p>
+              Review existing internal CAD, drone sweeps, core scans, and presentation decks to ship
+              high-impact quick wins immediately—while getting on-site for field shoots, event
+              coverage, and authentic operations footage.
+            </p>
+          </article>
+
+          <article class="roadmap-step step-5">
+            <div class="roadmap-head-row">
+              <span class="v3-icon-badge step-5" aria-hidden="true">
+                <svg viewBox="0 0 40 40">
+                  <path d="M7 28 C12.5 28 15 11 20 11 C25 11 27.5 28 33 28" fill="none" stroke="#0F766E" stroke-width="2.2" stroke-linecap="round"/>
+                  <line x1="20" y1="11" x2="20" y2="29" stroke="#C67C2B" stroke-width="1.9" stroke-dasharray="2.5 2.5"/>
+                  <circle cx="20" cy="11" r="2.8" fill="#C67C2B"/>
+                </svg>
+              </span>
+              <div class="roadmap-num">Phase 05 · Evolution</div>
+            </div>
+            <h3>Brand Voice &amp; Thought Leadership</h3>
+            <p>
+              Elevate KoBold's directors, executives, and board as the visible voice of the
+              industry—building a dedicated program of interviews, high-profile panels, and solo
+              features designed to make participation effortless and genuinely exciting for the
+              leaders ready to step forward.
+            </p>
+          </article>
+        </div>
+
+        <!-- ELEVATED STRATEGIC BRIDGE: CROSS-DISCIPLINARY PEER STORYTELLING (V5 TEAL ICONOGRAPHIC) -->
+        <div class="peer-bridge-card">
+          <div class="peer-bridge-copy">
+            <div class="eyebrow" style="margin-bottom:10px;">Bridging Strategy &amp; Science · KoBold's Anti-Silo Advantage</div>
+            <h3 class="headline-sans-grad card-scale">
+              <span>Science from the scientists.</span>
+              <span>Storytelling from the producer.</span>
+            </h3>
+            <p>
+              KoBold's advantage comes from breaking down silos—bringing geologists, data scientists,
+              software engineers, and hardware builders into the same room so each discipline brings
+              its deepest strength to the problem. <strong>Its media engine should follow the exact
+              same philosophy.</strong>
+            </p>
+            <p>
+              Rather than expecting a single producer to match a PhD geophysicist—or pulling
+              specialists off technical breakthroughs to wrestle with narrative pacing—this model
+              deliberately pairs experts across different disciplines, locations, and levels in
+              conversation with each other: a hardware director interviewing a site manager in the
+              field, a data scientist unpacking real-world execution with a regional geologist, or an
+              executive exploring strategy alongside an exploration lead.
+            </p>
+            <div class="peer-outcomes">
+              <span class="peer-chip">Authentic peer dialogue</span>
+              <span class="peer-chip">Fuels internal comms &amp; external authority</span>
+              <span class="peer-chip">Scales across all 8 operating countries</span>
+            </div>
+          </div>
+
+          <div class="peer-bridge-diagram">
+            <svg viewBox="0 0 640 436" role="img" aria-label="Human-first cross-disciplinary peer dialogue architecture">
+              <defs>
+                <linearGradient id="kbProdGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#0F2D52"/>
+                  <stop offset="100%" stop-color="#0F766E"/>
+                </linearGradient>
+              </defs>
+
+              <!-- LEFT PERSON: Technical Lead Silhouette + Chip Badge -->
+              <g transform="translate(132, 114)">
+                <circle cx="0" cy="0" r="64" fill="#EFF6FF" stroke="#0F2D52" stroke-width="2.2"/>
+                <circle cx="0" cy="-17" r="17.5" fill="#0F2D52"/>
+                <path d="M-31 33 C-31 12 -19 3 0 3 C19 3 31 12 31 33" fill="#0F2D52"/>
+                <!-- Chip badge -->
+                <circle cx="48" cy="-42" r="18" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.9"/>
+                <rect x="41" y="-49" width="14" height="14" rx="2.5" fill="none" stroke="#0F2D52" stroke-width="1.8"/>
+                <path d="M45 -49 V-53 M51 -49 V-53 M45 -35 V-31 M51 -35 V-31 M41 -45 H37 M41 -39 H37 M55 -45 H59 M55 -39 H59" stroke="#0284C7" stroke-width="1.6" stroke-linecap="round"/>
+                <text x="0" y="90" fill="#0F2D52" font-family="IBM Plex Mono, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4" text-anchor="middle">TECHNICAL LEAD</text>
+              </g>
+
+              <!-- RIGHT PERSON: Field Specialist Silhouette + Mountain Badge -->
+              <g transform="translate(508, 114)">
+                <circle cx="0" cy="0" r="64" fill="#ECFDF9" stroke="#0D9488" stroke-width="2.2"/>
+                <circle cx="0" cy="-17" r="17.5" fill="#0F766E"/>
+                <path d="M-31 33 C-31 12 -19 3 0 3 C19 3 31 12 31 33" fill="#0F766E"/>
+                <!-- Mountain badge -->
+                <circle cx="-48" cy="-42" r="18" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.9"/>
+                <path d="M-58 -35 L-50 -48 L-44 -39 L-40 -43 L-36 -35 Z" fill="none" stroke="#0D9488" stroke-width="1.9" stroke-linejoin="round"/>
+                <text x="0" y="90" fill="#0F766E" font-family="IBM Plex Mono, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4" text-anchor="middle">FIELD SPECIALIST</text>
+              </g>
+
+              <!-- CENTER LIVE ANIMATED ACOUSTIC VOICE WAVEFORMS -->
+              <g transform="translate(320, 114)">
+                <line x1="-112" y1="0" x2="112" y2="0" stroke="rgba(13,148,136,0.22)" stroke-width="1.5" stroke-dasharray="4 4"/>
+                <rect class="kb-wave-bar w1" x="-58" y="-12" width="8" height="24" rx="4" fill="#0F2D52"/>
+                <rect class="kb-wave-bar w2" x="-40" y="-21" width="8" height="42" rx="4" fill="#0284C7"/>
+                <rect class="kb-wave-bar w3" x="-22" y="-15" width="8" height="30" rx="4" fill="#0F766E"/>
+                <rect class="kb-wave-bar w4" x="-4"  y="-28" width="8" height="56" rx="4" fill="#14B8A6"/>
+                <rect class="kb-wave-bar w5" x="14"  y="-17" width="8" height="34" rx="4" fill="#0284C7"/>
+                <rect class="kb-wave-bar w6" x="32"  y="-23" width="8" height="46" rx="4" fill="#0D9488"/>
+                <rect class="kb-wave-bar w7" x="50"  y="-12" width="8" height="24" rx="4" fill="#C67C2B"/>
+                <text x="0" y="-44" fill="#475569" font-family="IBM Plex Mono, monospace" font-size="10.5" font-weight="700" letter-spacing="1.6" text-anchor="middle">PEER CONVERSATION</text>
+              </g>
+
+              <!-- Focusing Line Down to Producer Lens -->
+              <line x1="320" y1="152" x2="320" y2="226" stroke="#0D9488" stroke-width="2.4"/>
+
+              <!-- CENTER PRODUCER VIEWFINDER / APERTURE HUB -->
+              <g transform="translate(320, 268)">
+                <rect x="-108" y="-40" width="216" height="80" rx="40" fill="url(#kbProdGrad)"/>
+                <g transform="translate(-52, 0)">
+                  <rect x="-20" y="-14" width="40" height="28" rx="6" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+                  <circle cx="0" cy="0" r="8" fill="none" stroke="#2DD4BF" stroke-width="2.4"/>
+                  <circle cx="12" cy="-8" r="2" fill="#7DD3FC"/>
+                </g>
+                <text x="28" y="-4" fill="#FFFFFF" font-family="IBM Plex Mono, monospace" font-size="13.5" font-weight="700" letter-spacing="1.6" text-anchor="middle">PRODUCER</text>
+                <text x="28" y="15" fill="#CCFBF1" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5" font-weight="600" text-anchor="middle">Story · Craft</text>
+              </g>
+
+              <!-- Curved Output Paths -->
+              <path d="M 268 308 C 268 338, 168 328, 168 358" fill="none" stroke="#0F2D52" stroke-width="2.2"/>
+              <path d="M 372 308 C 372 338, 472 328, 472 358" fill="none" stroke="#0D9488" stroke-width="2.2"/>
+
+              <!-- Output Medallion Left: Internal Teams -->
+              <g transform="translate(56, 360)">
+                <rect x="0" y="0" width="224" height="58" rx="12" fill="#F0F9FF" stroke="rgba(2,132,199,0.30)" stroke-width="1.6"/>
+                <g transform="translate(34, 29)">
+                  <circle cx="0" cy="-6" r="6" fill="none" stroke="#0F2D52" stroke-width="2"/>
+                  <path d="M-11 10 C-11 3 -6 1 0 1 C6 1 11 3 11 10" fill="none" stroke="#0F2D52" stroke-width="2" stroke-linecap="round"/>
+                </g>
+                <text x="62" y="34" fill="#0F172A" font-family="IBM Plex Mono, monospace" font-size="12.5" font-weight="700" letter-spacing="1">INTERNAL TEAMS</text>
+              </g>
+
+              <!-- Output Medallion Right: Public Trust -->
+              <g transform="translate(360, 360)">
+                <rect x="0" y="0" width="224" height="58" rx="12" fill="#ECFDF9" stroke="rgba(13,148,136,0.36)" stroke-width="1.6"/>
+                <g transform="translate(34, 29)">
+                  <circle cx="0" cy="0" r="4.2" fill="#0D9488"/>
+                  <path d="M-9 -7 A12 12 0 0 0 -9 7 M9 -7 A12 12 0 0 1 9 7" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M-14 -11 A18 18 0 0 0 -14 11 M14 -11 A18 18 0 0 1 14 11" fill="none" stroke="#14B8A6" stroke-width="1.6" stroke-linecap="round"/>
+                </g>
+                <text x="62" y="34" fill="#0F172A" font-family="IBM Plex Mono, monospace" font-size="12.5" font-weight="700" letter-spacing="1">PUBLIC TRUST</text>
+              </g>
+            </svg>
+          </div>
+        </div>
+
+        <!-- SPARSE FULL-WIDTH ASSET SYSTEM BREATHER (BETWEEN STORYTELLING & BAYESIAN EXPLORER) -->
+        <div class="v3-systems-strip asset-breather">
+          <article class="v3-visual-card asset-breather-card">
+            <div class="asset-breather-copy">
+              <div class="v3-card-top">
+                <span class="v3-card-kicker">Asset System · Multi-Market Scale</span>
+                <span class="v3-card-pill">EN · FR · FI Ready</span>
+              </div>
+              <h3 class="asset-breather-title">One visual pipeline, <em class="serif-em">built to travel.</em></h3>
+              <p class="v3-card-caption">
+                Unlock existing technical models, aerial sweeps, and core imagery once—then publish
+                seamlessly across video, interactive web, and international keynotes without
+                rebuilding from scratch.
+              </p>
+            </div>
+
+            <div class="v3-card-svg-wrap asset-breather-diagram">
+              <svg viewBox="0 0 560 212" role="img" aria-label="One visual system turning CAD, Field, and Core assets into Video, Web, and Stage outputs">
+                <defs>
+                  <linearGradient id="kbSysHubGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#0F2D52"/>
+                    <stop offset="100%" stop-color="#0D9488"/>
+                  </linearGradient>
+                </defs>
+                <!-- Left Inputs: CAD, FIELD, CORE -->
+                <g>
+                  <rect x="8" y="10" width="114" height="54" rx="11" fill="#F0F7FF" stroke="rgba(2,132,199,0.28)" stroke-width="1.4"/>
+                  <g transform="translate(36, 37)">
+                    <polygon points="0,-12 10.5,-6 10.5,6 0,12 -10.5,6 -10.5,-6" fill="none" stroke="#0F2D52" stroke-width="1.9" stroke-linejoin="round"/>
+                    <path d="M-10.5,-6 L0,0 L10.5,-6 M0,0 V12" fill="none" stroke="#0284C7" stroke-width="1.7"/>
+                  </g>
+                  <text x="82" y="41" fill="#0F2D52" font-family="IBM Plex Mono, monospace" font-size="11.5" font-weight="700" text-anchor="middle">CAD</text>
+
+                  <rect x="8" y="79" width="114" height="54" rx="11" fill="#F0F7FF" stroke="rgba(2,132,199,0.28)" stroke-width="1.4"/>
+                  <g transform="translate(36, 106)">
+                    <line x1="-8.5" y1="-7" x2="8.5" y2="7" stroke="#0F2D52" stroke-width="1.8"/>
+                    <line x1="8.5" y1="-7" x2="-8.5" y2="7" stroke="#0F2D52" stroke-width="1.8"/>
+                    <circle cx="-8.5" cy="-7" r="3.6" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.7"/>
+                    <circle cx="8.5" cy="-7" r="3.6" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.7"/>
+                    <circle cx="-8.5" cy="7" r="3.6" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.7"/>
+                    <circle cx="8.5" cy="7" r="3.6" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.7"/>
+                    <rect x="-3.2" y="-3.2" width="6.4" height="6.4" rx="1.6" fill="#0D9488"/>
+                  </g>
+                  <text x="82" y="110" fill="#0F2D52" font-family="IBM Plex Mono, monospace" font-size="11.5" font-weight="700" text-anchor="middle">FIELD</text>
+
+                  <rect x="8" y="148" width="114" height="54" rx="11" fill="#F0F7FF" stroke="rgba(2,132,199,0.28)" stroke-width="1.4"/>
+                  <g transform="translate(36, 175)">
+                    <ellipse cx="0" cy="-9.5" rx="9.5" ry="4" fill="none" stroke="#0F2D52" stroke-width="1.9"/>
+                    <path d="M-9.5,-9.5 V9.5 A9.5,4 0 0 0 9.5,9.5 V-9.5" fill="none" stroke="#0F2D52" stroke-width="1.9"/>
+                    <path d="M-9.5,0 A9.5,4 0 0 0 9.5,0" fill="none" stroke="#0D9488" stroke-width="1.7"/>
+                  </g>
+                  <text x="82" y="179" fill="#0F2D52" font-family="IBM Plex Mono, monospace" font-size="11.5" font-weight="700" text-anchor="middle">CORE</text>
+                </g>
+
+                <!-- Flow Lines In -->
+                <path d="M 122 37 C 168 37, 170 106, 212 106" fill="none" stroke="#0284C7" stroke-width="1.9"/>
+                <path d="M 122 106 L 212 106" fill="none" stroke="#0F2D52" stroke-width="2.1"/>
+                <path d="M 122 175 C 168 175, 170 106, 212 106" fill="none" stroke="#0284C7" stroke-width="1.9"/>
+                <circle class="kb-flow-dot in" cx="128" cy="106" r="4.5" fill="#14B8A6"/>
+
+                <!-- Center Hub: ONE SYSTEM -->
+                <g transform="translate(212, 48)">
+                  <rect x="0" y="0" width="136" height="116" rx="16" fill="url(#kbSysHubGrad)"/>
+                  <rect x="32" y="20" width="72" height="44" rx="6" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+                  <polygon points="62,34 76,42 62,50" fill="#2DD4BF"/>
+                  <line x1="52" y1="74" x2="84" y2="74" stroke="#99F6E4" stroke-width="2.4" stroke-linecap="round"/>
+                  <line x1="68" y1="64" x2="68" y2="74" stroke="#99F6E4" stroke-width="2.4"/>
+                  <text x="68" y="99" fill="#CCFBF1" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="700" letter-spacing="1.2" text-anchor="middle">ONE SYSTEM</text>
+                </g>
+
+                <!-- Flow Lines Out -->
+                <path d="M 348 106 C 390 106, 392 37, 438 37" fill="none" stroke="#0D9488" stroke-width="1.9"/>
+                <path d="M 348 106 L 438 106" fill="none" stroke="#0D9488" stroke-width="2.1"/>
+                <path d="M 348 106 C 390 106, 392 175, 438 175" fill="none" stroke="#0D9488" stroke-width="1.9"/>
+                <circle class="kb-flow-dot out" cx="354" cy="106" r="4.5" fill="#0D9488"/>
+
+                <!-- Right Outputs: VIDEO, WEB, STAGE -->
+                <g>
+                  <rect x="438" y="10" width="114" height="54" rx="11" fill="#ECFDF9" stroke="rgba(13,148,136,0.36)" stroke-width="1.4"/>
+                  <g transform="translate(466, 37)">
+                    <rect x="-11" y="-8.5" width="22" height="17" rx="3.2" fill="none" stroke="#0F766E" stroke-width="1.9"/>
+                    <polygon points="-3,-4 5,0 -3,4" fill="#14B8A6"/>
+                  </g>
+                  <text x="512" y="41" fill="#0F766E" font-family="IBM Plex Mono, monospace" font-size="11.5" font-weight="700" text-anchor="middle">VIDEO</text>
+
+                  <rect x="438" y="79" width="114" height="54" rx="11" fill="#ECFDF9" stroke="rgba(13,148,136,0.36)" stroke-width="1.4"/>
+                  <g transform="translate(466, 106)">
+                    <circle cx="0" cy="0" r="11" fill="none" stroke="#0F766E" stroke-width="1.9"/>
+                    <ellipse cx="0" cy="0" rx="5" ry="11" fill="none" stroke="#14B8A6" stroke-width="1.5"/>
+                    <line x1="-11" y1="0" x2="11" y2="0" stroke="#0F766E" stroke-width="1.5"/>
+                  </g>
+                  <text x="512" y="110" fill="#0F766E" font-family="IBM Plex Mono, monospace" font-size="11.5" font-weight="700" text-anchor="middle">WEB</text>
+
+                  <rect x="438" y="148" width="114" height="54" rx="11" fill="#ECFDF9" stroke="rgba(13,148,136,0.36)" stroke-width="1.4"/>
+                  <g transform="translate(466, 175)">
+                    <rect x="-12" y="-10" width="24" height="15" rx="2.5" fill="none" stroke="#0F766E" stroke-width="1.9"/>
+                    <path d="M-6 11 L0 5 L6 11" fill="none" stroke="#14B8A6" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+                  </g>
+                  <text x="512" y="179" fill="#0F766E" font-family="IBM Plex Mono, monospace" font-size="11.5" font-weight="700" text-anchor="middle">STAGE</text>
+                </g>
+              </svg>
+            </div>
+          </article>
+        </div>
+
+        <!-- ELEVATED EDITORIAL TRANSLATION: INTERACTIVE 3-CYCLE SOIL STRATA & PROBABILITY EXPLORER -->
+        <div class="editorial-box soil-explorer-box" id="soilCycleExplorer">
+          <div class="soil-explorer-head">
+            <div>
+              <div class="eyebrow" style="margin-bottom:6px;">Editorial Translation · Turning Static Science Into Intuition</div>
+              <h3>Making <em class="serif-em">"Bayesian Uncertainty"</em> visible in ten seconds.</h3>
+            </div>
+            <div class="soil-cycle-controls" role="tablist" aria-label="Bayesian Discovery Cycles">
+              <button type="button" class="soil-cycle-btn active" data-cycle="0" role="tab" aria-selected="true">
+                <span>01</span> Prior
+              </button>
+              <button type="button" class="soil-cycle-btn" data-cycle="1" role="tab" aria-selected="false">
+                <span>02</span> Aerial + Core
+              </button>
+              <button type="button" class="soil-cycle-btn" data-cycle="2" role="tab" aria-selected="false">
+                <span>03</span> Drill Lock
+              </button>
+            </div>
+          </div>
+
+          <div class="soil-explorer-grid">
+            <!-- LEFT: Living Circular Geological Cutaway + 4 Tethered Sharpening Histograms -->
+            <div class="soil-stage-wrap">
+              <svg id="soilStrataSvg" viewBox="0 0 680 390" role="img" aria-label="Interactive circular soil strata cutaway linked to four narrowing Bayesian probability histograms">
+                <defs>
+                  <clipPath id="soilCircleClip">
+                    <circle cx="176" cy="196" r="152"/>
+                  </clipPath>
+                  <linearGradient id="soilSkyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="#BAE6FD"/>
+                    <stop offset="100%" stop-color="#E0F2FE"/>
+                  </linearGradient>
+                  <linearGradient id="oreBodyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#D97706"/>
+                    <stop offset="52%" stop-color="#B45309"/>
+                    <stop offset="100%" stop-color="#0F766E"/>
+                  </linearGradient>
+                  <radialGradient id="oreUncertainGlow" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.34"/>
+                    <stop offset="65%" stop-color="#D97706" stop-opacity="0.18"/>
+                    <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+                  </radialGradient>
+                </defs>
+
+                <!-- Circular Geological Cutaway -->
+                <g clip-path="url(#soilCircleClip)">
+                  <!-- Sky Horizon -->
+                  <rect x="20" y="40" width="312" height="66" fill="url(#soilSkyGrad)"/>
+                  <!-- Layer 1: Warm Overburden Topsoil -->
+                  <path d="M20 106 Q110 98 184 105 T336 102 L336 154 L20 154 Z" fill="#B58E6D"/>
+                  <!-- Layer 2: Weathered Laterite / Sandstone -->
+                  <path d="M20 150 Q120 160 202 148 T336 156 L336 218 L20 218 Z" fill="#8A6144"/>
+                  <!-- Layer 3: Mineralized Fractured Shale -->
+                  <path d="M20 214 Q112 204 205 216 T336 210 L336 286 L20 286 Z" fill="#3B5160"/>
+                  <!-- Layer 4: Deep Basement Basalt -->
+                  <path d="M20 282 Q128 292 220 278 T336 286 L336 360 L20 360 Z" fill="#172536"/>
+
+                  <!-- Subtle Stratigraphic Texture Hairlines -->
+                  <path d="M24 128 Q140 122 330 132" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+                  <path d="M24 184 Q150 192 330 178" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+                  <path d="M24 248 Q160 238 330 252" fill="none" stroke="rgba(45,212,191,0.18)" stroke-width="1" stroke-dasharray="4 4"/>
+
+                  <!-- Uncertainty Halo (shrinks dramatically across Cycles 01 -> 03!) -->
+                  <ellipse id="soilUncertainCloud" cx="174" cy="226" rx="108" ry="64" fill="url(#oreUncertainGlow)" stroke="rgba(45,212,191,0.55)" stroke-width="1.6" stroke-dasharray="5 5"/>
+
+                  <!-- Converging Orebody Silhouette (sharpens & intensifies across Cycles 01 -> 03!) -->
+                  <g id="soilOreGroup" transform="translate(174, 228) scale(1.26, 1.12)">
+                    <path d="M-52,-12 C-48,-36 -16,-44 18,-36 C48,-28 60,-4 48,20 C36,42 -4,46 -32,34 C-52,25 -56,6 -52,-12 Z" fill="url(#oreBodyGrad)" opacity="0.32" id="soilOreShape"/>
+                  </g>
+
+                  <!-- Drillhole / Aerial Measurement Vector (appears in Cycle 02 & locks in Cycle 03!) -->
+                  <g id="soilDrillRig" opacity="0">
+                    <line x1="174" y1="84" x2="174" y2="254" stroke="#2DD4BF" stroke-width="2.2" stroke-dasharray="4 3"/>
+                    <polygon points="168,105 174,90 180,105" fill="#0F2D52"/>
+                    <circle cx="174" cy="228" r="7" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+                    <circle cx="174" cy="228" r="3" fill="#2DD4BF"/>
+                  </g>
+                </g>
+
+                <!-- Crisp Outer Ring + Depth Scale Tick -->
+                <circle cx="176" cy="196" r="152" fill="none" stroke="#0F2D52" stroke-width="2.4"/>
+                <circle cx="176" cy="196" r="158" fill="none" stroke="rgba(13,148,136,0.24)" stroke-width="1.2" stroke-dasharray="4 6"/>
+                <text x="176" y="374" fill="#475569" font-family="IBM Plex Mono, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" text-anchor="middle" id="soilCycleTag">CYCLE 01 · WIDE PRIOR UNCERTAINTY</text>
+
+                <!-- Leader Lines from Earth Horizons -> 4 Live Probability Histograms -->
+                <polyline points="146,124 316,66 376,66" fill="none" stroke="#0F2D52" stroke-width="1.4" opacity="0.65"/>
+                <circle cx="146" cy="124" r="3.5" fill="#0F2D52"/>
+
+                <polyline points="118,184 316,154 376,154" fill="none" stroke="#0284C7" stroke-width="1.4" opacity="0.7"/>
+                <circle cx="118" cy="184" r="3.5" fill="#0284C7"/>
+
+                <polyline points="196,226 316,242 376,242" fill="none" stroke="#0D9488" stroke-width="1.6" opacity="0.85"/>
+                <circle cx="196" cy="226" r="4" fill="#0D9488"/>
+
+                <polyline points="154,274 316,330 376,330" fill="none" stroke="#C67C2B" stroke-width="1.5" opacity="0.8"/>
+                <circle cx="154" cy="274" r="3.5" fill="#C67C2B"/>
+
+                <!-- 4 Glass Probability Histogram Cards (bars dynamically updated by app.js!) -->
+                <g transform="translate(378, 22)">
+                  <rect x="0" y="0" width="286" height="78" rx="10" fill="#FFFFFF" stroke="rgba(15,45,82,0.14)" stroke-width="1.3"/>
+                  <text x="12" y="18" fill="#0F2D52" font-family="IBM Plex Mono, monospace" font-size="9.5" font-weight="700" letter-spacing="0.9">ELEMENT CONCENTRATION</text>
+                  <text x="274" y="18" fill="#0D9488" font-family="IBM Plex Mono, monospace" font-size="9" font-weight="700" text-anchor="end" id="histLbl0">±42% SPREAD</text>
+                  <g id="histBars0" transform="translate(14, 24)"></g>
+                </g>
+
+                <g transform="translate(378, 110)">
+                  <rect x="0" y="0" width="286" height="78" rx="10" fill="#FFFFFF" stroke="rgba(2,132,199,0.18)" stroke-width="1.3"/>
+                  <text x="12" y="18" fill="#0369A1" font-family="IBM Plex Mono, monospace" font-size="9.5" font-weight="700" letter-spacing="0.9">ROCK STRENGTH</text>
+                  <text x="274" y="18" fill="#0284C7" font-family="IBM Plex Mono, monospace" font-size="9" font-weight="700" text-anchor="end" id="histLbl1">±38% SPREAD</text>
+                  <g id="histBars1" transform="translate(14, 24)"></g>
+                </g>
+
+                <g transform="translate(378, 198)">
+                  <rect x="0" y="0" width="286" height="78" rx="10" fill="#FFFFFF" stroke="rgba(13,148,136,0.24)" stroke-width="1.3"/>
+                  <text x="12" y="18" fill="#0F766E" font-family="IBM Plex Mono, monospace" font-size="9.5" font-weight="700" letter-spacing="0.9">CONDUCTIVITY (EM)</text>
+                  <text x="274" y="18" fill="#0F766E" font-family="IBM Plex Mono, monospace" font-size="9" font-weight="700" text-anchor="end" id="histLbl2">±46% SPREAD</text>
+                  <g id="histBars2" transform="translate(14, 24)"></g>
+                </g>
+
+                <g transform="translate(378, 286)">
+                  <rect x="0" y="0" width="286" height="78" rx="10" fill="#FFFFFF" stroke="rgba(198,124,43,0.24)" stroke-width="1.3"/>
+                  <text x="12" y="18" fill="#9A5B13" font-family="IBM Plex Mono, monospace" font-size="9.5" font-weight="700" letter-spacing="0.9">MAGNETICS</text>
+                  <text x="274" y="18" fill="#C67C2B" font-family="IBM Plex Mono, monospace" font-size="9" font-weight="700" text-anchor="end" id="histLbl3">±40% SPREAD</text>
+                  <g id="histBars3" transform="translate(14, 24)"></g>
+                </g>
+              </svg>
+
+              <!-- Interactive Scrubber Slider -->
+              <div class="soil-scrubber-bar">
+                <span class="soil-scrub-lbl">Drag or Click Cycle</span>
+                <input type="range" id="soilCycleSlider" min="0" max="2" step="1" value="0" aria-label="Scrub Bayesian exploration cycle from Prior to Drill Lock" />
+                <span class="soil-conf-pill" id="soilConfPill">32% Confidence</span>
+              </div>
+            </div>
+
+            <!-- RIGHT: Plain-English Editorial Translation & Producer Judgment -->
+            <div class="soil-copy-col">
+              <div class="soil-state-card">
+                <div class="ed-col-label" id="soilStateKicker">Cycle 01 / What You're Seeing</div>
+                <h4 id="soilStateTitle">Wide flat bars = high risk.</h4>
+                <p id="soilStateDesc">
+                  Before new data arrives, the model honestly maps everything we don't know yet: a wide
+                  subsurface ghost zone and flat probability curves across all four rock properties.
+                </p>
+              </div>
+
+              <div class="soil-script-card">
+                <div class="ed-col-label">15-Second Plain-English Script Beat</div>
+                <p class="ed-quote">
+                  "Traditional exploration asks for a single guess—and drills blind. KoBold maps every
+                  possible outcome first, measures what we don't know yet, and places each drill hole
+                  where it buys the most certainty."
+                </p>
+              </div>
+
+              <div class="soil-why-note">
+                <strong>Editorial Takeaway:</strong> Static slides tell viewers uncertainty shrinks;
+                scrubbing the cutaway lets investors immediately feel <strong>capital efficiency</strong>
+                and host communities see <strong>fewer wasted drill pads</strong>.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         BAND 3: INTERACTIVE EXAMPLES LAB (CRISP WHITE — ATTACHED APP WIDGET!)
+         Order: 01 Hardware Explainer -> 02 Multilingual Graphics -> 03 Drag/Zoom Map
+         ==================================================================== -->
+    <section id="ograf-demo" class="band band-light ograf-band">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">03 / Interactive Examples · Click, Drag &amp; Test Live</div>
+            <h2 class="section-h2">Built once, updated in seconds—<em class="serif-em">across video, web, and languages.</em></h2>
+            <p class="lead">
+              Three live interactive widgets running directly in your browser using the same reusable
+              graphics we use inside DaVinci Resolve. Explore all three tabs below—or let the
+              guided preview cycle automatically.
+            </p>
+          </div>
+        </div>
+
+        <!-- Unified Interactive App Shell (Tabs Fused Directly to Top of Stage!) -->
+        <div class="lab-shell" id="interactiveLabShell">
+          <div class="lab-shell-bar">
+            <div class="lab-tabs-fused" role="tablist" aria-label="Interactive Science Demos">
+              <button class="lab-tab-btn active" role="tab" aria-selected="true" data-tab="panel-cad">
+                <span class="tab-dot"></span>
+                <span>01 · Hardware Explainer</span>
+                <span class="tab-progress-fill"></span>
+              </button>
+              <button class="lab-tab-btn" role="tab" aria-selected="false" data-tab="panel-bayesian">
+                <span class="tab-dot"></span>
+                <span>02 · Reusable Graphics (OGraf)</span>
+                <span class="tab-progress-fill"></span>
+              </button>
+              <button class="lab-tab-btn" role="tab" aria-selected="false" data-tab="panel-mingomba">
+                <span class="tab-dot"></span>
+                <span>03 · Interactive Site Map</span>
+                <span class="tab-progress-fill"></span>
+              </button>
+            </div>
+
+            <div class="lab-tour-controls">
+              <span class="lab-live-badge"><span class="live-dot"></span>Interactive</span>
+              <button type="button" id="tourToggleBtn" class="tour-btn" title="Toggle auto-cycling preview">
+                Pause Tour
+              </button>
+            </div>
+          </div>
+
+          <!-- TAB PANEL 1 (NOW FIRST!): EXPLODED HYPERPOD CAD + ANIMATED CALLOUTS -->
+          <div id="panel-cad" class="lab-panel active" role="tabpanel">
+            <div class="ograf-workspace">
+              <div class="ograf-monitor light-studio" id="cadMonitor">
+                <video id="cadVideo" class="bg-render" muted playsinline preload="metadata" poster="./assets/renders/hpexp_f090_exploded.png">
+                  <source src="./assets/clips/06_hyperpod_exploded_cad.mp4" type="video/mp4" />
+                </video>
+                <div id="ografCadMount"></div>
+              </div>
+
+              <aside class="inspector-panel" aria-label="Exploded CAD Inspector Controls">
+                <div class="sidebar-explainer">
+                  <div class="sidebar-ex-kicker">What You're Looking At</div>
+                  <p>
+                    An animated 3D teardown of KoBold's <strong>Hyperpod™</strong> sensor pod paired
+                    with live, editable callouts that lock onto moving parts automatically.
+                  </p>
+                  <div class="sidebar-ex-why">
+                    <strong>Why it matters:</strong> Turns internal engineering CAD into public
+                    explainers—toggle <strong>EN / FR / FI</strong> below to relabel video and web
+                    graphics in one click.
+                  </div>
+                </div>
+
+                <div class="ctrl-block">
+                  <div class="ctrl-label">1. Replay Exploded Animation</div>
+                  <button id="playCadSyncBtn" class="btn btn-primary" style="width:100%;">▶ Play Explode + Animated Callouts</button>
+                </div>
+
+                <div class="ctrl-block">
+                  <div class="ctrl-label">2. Live Language Switch (Synced Across Tabs)</div>
+                  <div class="seg-row js-sync-lang" id="cadLangGroup">
+                    <button class="seg-btn active" data-lang="EN">EN · ZM</button>
+                    <button class="seg-btn" data-lang="FR">FR · QC/CD</button>
+                    <button class="seg-btn" data-lang="FI">FI · Suomi</button>
+                  </div>
+                </div>
+
+                <div class="ctrl-block">
+                  <div class="ctrl-label">3. Title Overlay</div>
+                  <div class="seg-row-2" id="cadHeaderGroup">
+                    <button class="seg-btn active" data-hdr="on">Show Title</button>
+                    <button class="seg-btn" data-hdr="off">Callouts Only</button>
+                  </div>
+                </div>
+              </aside>
+            </div>
+          </div>
+
+          <!-- TAB PANEL 2 (NOW SECOND!): MULTILINGUAL RESOLVE VIDEO GRAPHICS -->
+          <div id="panel-bayesian" class="lab-panel" role="tabpanel">
+            <div class="ograf-workspace">
+              <div class="ograf-monitor">
+                <img id="ografBgRender" class="bg-render" src="./assets/renders/poc_f060_drilling.png" alt="Cycles Bayesian Subsurface Render" />
+                <div id="ografMount"></div>
+              </div>
+
+              <aside class="inspector-panel" aria-label="Live Multilingual Graphics Controls">
+                <div class="sidebar-explainer">
+                  <div class="sidebar-ex-kicker">What You're Looking At</div>
+                  <p>
+                    A live, reusable <strong>OGraf</strong> graphics system built with open web
+                    standards—so the exact same template runs inside broadcast video edits,
+                    interactive web pages, live streams, and stage presentations.
+                  </p>
+                  <div class="sidebar-ex-why">
+                    <strong>Why it matters:</strong> Build brand motion graphics once and deploy
+                    them across every platform and channel—updating live data, speaker titles, and
+                    languages (EN / FR / FI) in seconds without re-rendering.
+                  </div>
+                </div>
+
+                <div class="ctrl-block">
+                  <div class="ctrl-label">1. Discovery Stage</div>
+                  <div class="seg-row" id="stageGroup">
+                    <button class="seg-btn" data-stage="PRIOR">01 Prior</button>
+                    <button class="seg-btn active" data-stage="HYPERPOD_DRILL">02 Drill</button>
+                    <button class="seg-btn" data-stage="POSTERIOR_MINE">03 Mine</button>
+                  </div>
+                </div>
+
+                <div class="ctrl-block">
+                  <div class="ctrl-label">2. Live Market Language</div>
+                  <div class="seg-row js-sync-lang" id="langGroup">
+                    <button class="seg-btn active" data-lang="EN">EN · ZM</button>
+                    <button class="seg-btn" data-lang="FR">FR · QC/CD</button>
+                    <button class="seg-btn" data-lang="FI">FI · Suomi</button>
+                  </div>
+                </div>
+
+                <div class="ctrl-block">
+                  <div class="ctrl-label">3. Speaker Lower-Third</div>
+                  <div class="seg-row" id="ltGroup">
+                    <button class="seg-btn active" data-lt="OFF">Off</button>
+                    <button class="seg-btn" data-lt="CHRIS">Producer</button>
+                    <button class="seg-btn" data-lt="FIELD">Geologist</button>
+                  </div>
+                </div>
+
+                <button id="replayHudBtn" class="btn">Replay Entrance Animation</button>
+              </aside>
+            </div>
+          </div>
+
+          <!-- TAB PANEL 3 (NOW THIRD!): TRUE INTERACTIVE CLICK-DRAG-ZOOM COPPERBELT MAP -->
+          <div id="panel-mingomba" class="lab-panel" role="tabpanel">
+            <div class="ograf-workspace">
+              <div class="ograf-monitor" id="mingombaMonitor">
+                <!-- Populated dynamically by interactive-map.js: drag pan, scroll zoom, crisp non-overlapping waypoints -->
+                <div id="interactiveMapMount" style="width:100%; height:100%;"></div>
+              </div>
+
+              <aside class="inspector-panel" aria-label="Interactive Mingomba Map Controls">
+                <div class="sidebar-explainer">
+                  <div class="sidebar-ex-kicker">What You're Looking At</div>
+                  <p>
+                    A real <strong>38 × 38 km</strong> interactive satellite + elevation map of
+                    Mingomba and the Zambia–DRC border. <strong>Drag to pan, scroll to zoom, and
+                    tap any waypoint</strong> to fly there.
+                  </p>
+                  <div class="sidebar-ex-why">
+                    <strong>Why it matters:</strong> Replaces static, cropped map graphics with an
+                    explorable geospatial canvas for investors, governments, and host communities.
+                  </div>
+                </div>
+
+                <div class="ctrl-block">
+                  <div class="ctrl-label">1. Fly To Real Waypoint (or tap map)</div>
+                  <div class="seg-row-2" id="mapSiteGroup">
+                    <button class="seg-btn active" data-site="mingomba">Mingomba</button>
+                    <button class="seg-btn" data-site="kasumbalesa">Kasumbalesa · DRC</button>
+                    <button class="seg-btn" data-site="lubambe">Lubambe North</button>
+                    <button class="seg-btn" data-site="konkola">Konkola Basin</button>
+                    <button class="seg-btn" data-site="kafue" style="grid-column: span 2;">Kafue River Watershed</button>
+                  </div>
+                </div>
+
+                <div class="ctrl-block">
+                  <div class="ctrl-label">2. Synced Language</div>
+                  <div class="seg-row js-sync-lang" id="mapLangGroup">
+                    <button class="seg-btn active" data-lang="EN">EN · ZM</button>
+                    <button class="seg-btn" data-lang="FR">FR · QC/CD</button>
+                    <button class="seg-btn" data-lang="FI">FI · Suomi</button>
+                  </div>
+                </div>
+
+                <div class="map-dossier-box" id="mapDossierBox">
+                  <div class="map-dossier-coords" id="dossierCoords">12°16′28″S · 27°50′21″E · ZCCM-IH JOINT PARTNER</div>
+                  <div class="map-dossier-name" id="dossierName">Mingomba High-Grade Copper Deposit</div>
+                  <p class="map-dossier-desc" id="dossierDesc">
+                    KoBold's flagship discovery—fast-tracked from AI-guided drilling into full-scale
+                    underground mine development via KoBoMine™.
+                  </p>
+                  <div class="map-dossier-stat" id="dossierStat">$200M+ Local Investment · 550+ Zambian Team · 300k t/yr Target</div>
+                </div>
+
+                <button id="mapLightboxBtn" class="btn">▶ Watch 3D Aerial Flyover</button>
+              </aside>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         BAND 4: COMPACT SINGLE-ROW VISUAL REEL SLIDER (MID-DARK SLATE)
+         (Breaks up light sections & frames 3D visual studies like a screening room)
+         ==================================================================== -->
+    <section id="cycles-suite" class="band band-slate slider-band">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">04 / Additional Visual Studies · Single-Row Reel</div>
+            <h2 class="section-h2">More visual scenes, <em class="serif-em">ready to explore.</em></h2>
+            <p class="lead">
+              Scroll sideways to inspect additional proof-of-concept visual studies—terrain
+              surveys, mineral macro sequences, drill-core digitization, and data unification.
+              Click any card to play full HD video.
+            </p>
+          </div>
+          <div class="slider-nav">
+            <button type="button" id="sliderPrevBtn" class="slider-btn" aria-label="Scroll visuals left">←</button>
+            <button type="button" id="sliderNextBtn" class="slider-btn" aria-label="Scroll visuals right">→</button>
+          </div>
+        </div>
+
+        <div class="visual-slider" id="visualSlider" tabindex="0" aria-label="Scrollable visual clips">
+          <article class="slide-card js-lightbox-trigger" data-video="./assets/clips/05_daylight_terrain_survey.mp4" data-fullsrc="./assets/renders/terr_f075_survey.png" data-caption="SCENE 05 // DAYLIGHT TERRAIN & AERIAL ELEVATION SWEEP">
+            <div class="cycles-thumb">
+              <img src="./assets/renders/terr_f075_survey.png" alt="Sunlit Golden Hour Highland Terrain with Aerial Survey Laser Sweep" />
+              <span class="cycles-tag">Daylight Survey Terrain</span>
+              <span class="play-badge">▶ PLAY</span>
+            </div>
+            <div class="cycles-body">
+              <h3>Sunlit Terrain &amp; Elevation Sweep</h3>
+              <p>Natural daylight terrain relief revealing elevation contours beneath an active aerial survey sweep.</p>
+            </div>
+          </article>
+
+          <article class="slide-card js-lightbox-trigger" data-video="./assets/clips/07_mineral_macro.mp4" data-fullsrc="./assets/renders/min_f060_macro.png" data-caption="SCENE 07 // COPPERBELT MINERAL MACRO — CHALCOPYRITE VEIN & BORNITE TARNISH">
+            <div class="cycles-thumb">
+              <img src="./assets/renders/min_f060_macro.png" alt="Copperbelt Mineral Macro with Chalcopyrite Vein and Bornite Tarnish" />
+              <span class="cycles-tag">Mineral Macro Study</span>
+              <span class="play-badge">▶ PLAY</span>
+            </div>
+            <div class="cycles-body">
+              <h3>Copper Sulfide Macro Study</h3>
+              <p>Close-up geological specimen pairing brassy chalcopyrite veins and bornite tarnish for accessible mineral storytelling.</p>
+            </div>
+          </article>
+
+          <article class="slide-card js-lightbox-trigger" data-video="./assets/clips/03_drillcore_digital_twin.mp4" data-fullsrc="./assets/renders/core_f060_scanning.png" data-caption="SCENE 03 // PHYSICAL-TO-DIGITAL COPPER DRILL CORE SCANNER">
+            <div class="cycles-thumb">
+              <img src="./assets/renders/core_f060_scanning.png" alt="Copper Veined Drill Core Optical Scanner Digital Twin" />
+              <span class="cycles-tag">Field Geology + Digital Twin</span>
+              <span class="play-badge">▶ PLAY</span>
+            </div>
+            <div class="cycles-body">
+              <h3>Drill Core Optical Digitization</h3>
+              <p>Bridges physical core-shed work ("Human Intelligence") with automated mineral segmentation into an assay-mapped twin.</p>
+            </div>
+          </article>
+
+          <article class="slide-card js-lightbox-trigger" data-video="./assets/clips/04_hyperpod_sensors.mp4" data-fullsrc="./assets/renders/hp_f075_swaths.png" data-caption="SCENE 04 // HYPERPOD™ AIRBORNE 3-SENSOR SURVEY SWATHS">
+            <div class="cycles-thumb">
+              <img src="./assets/renders/hp_f075_swaths.png" alt="Hyperpod Airborne Multi-Sensor Swaths Over Terrain" />
+              <span class="cycles-tag">Hyperpod™ Active Survey</span>
+              <span class="play-badge">▶ PLAY</span>
+            </div>
+            <div class="cycles-body">
+              <h3>Simultaneous 3-Sensor Swaths</h3>
+              <p>Optical Imagery, Imaging Spectrometry, and Airborne LiDAR mapping Earth's crust 10× faster than satellites.</p>
+            </div>
+          </article>
+
+          <article class="slide-card js-lightbox-trigger" data-video="./assets/clips/02_terrashed_unification.mp4" data-fullsrc="./assets/renders/ts_f060_aligning.png" data-caption="SCENE 02 // TERRASHED® MULTI-SOURCE DATA UNIFICATION">
+            <div class="cycles-thumb">
+              <img src="./assets/renders/ts_f060_aligning.png" alt="TerraShed Multi-Layer Geological Data Unification" />
+              <span class="cycles-tag">TerraShed® Infrastructure</span>
+              <span class="play-badge">▶ PLAY</span>
+            </div>
+            <div class="cycles-body">
+              <h3>TerraShed® Data Unification</h3>
+              <p>Century-old archives, multilingual field logs, spectral bands, and geophysics aligned onto one unified crustal grid.</p>
+            </div>
+          </article>
+
+          <article class="slide-card js-lightbox-trigger" data-video="./assets/clips/08_mingomba_map_flyover.mp4" data-fullsrc="./assets/renders/mingomba_map_regional.png" data-caption="SCENE 08 // MINGOMBA 3D AERIAL FLYOVER — REAL SATELLITE & ELEVATION CONTEXT">
+            <div class="cycles-thumb">
+              <img src="./assets/renders/mingomba_map_regional.png" alt="Real Satellite and Elevation Relief Map of Mingomba Copper Deposit Zambia" />
+              <span class="cycles-tag">Regional Geospatial Context</span>
+              <span class="play-badge">▶ PLAY</span>
+            </div>
+            <div class="cycles-body">
+              <h3>Mingomba 3D Aerial Flyover</h3>
+              <p>Real-world Zambian Copperbelt satellite imagery, regional terrain relief, and official Zambia–DRC border cartography.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         BAND 5: POSITIONING & PROVEN CAPABILITIES (3 STEPPED PILLARS)
+         ==================================================================== -->
+    <section id="track-record" class="band band-light">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">05 / Positioning &amp; Proven Capabilities</div>
+            <h2 class="section-h2 headline-sans-grad">
+              <span>Editorial sensibility.</span>
+              <span>Technical fluency.</span>
+              <span>Process-driven execution.</span>
+            </h2>
+            <p class="lead">
+              Three disciplines built over 20+ years across brand, editorial, field production, and
+              visual systems—working together in one producer.
+            </p>
+          </div>
+        </div>
+
+        <div class="pillar-grid">
+          <!-- PILLAR 01: EDITORIAL SENSIBILITY (Indigo -> Cobalt) -->
+          <article class="pillar-card step-1">
+            <div class="pillar-top">
+              <span class="v3-icon-badge step-1" aria-hidden="true">
+                <svg viewBox="0 0 40 40">
+                  <polygon points="20,9 31,15 20,21 9,15" fill="none" stroke="#1E3A8A" stroke-width="2" stroke-linejoin="round"/>
+                  <path d="M9,20.5 L20,26.5 L31,20.5" fill="none" stroke="#2563EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M9,26 L20,32 L31,26" fill="none" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <span class="pillar-num">01 / Story &amp; Taste</span>
+            </div>
+
+            <h3>Editorial Sensibility</h3>
+            <p class="pillar-thesis">Knows what makes complex work resonate—and what to leave on the cutting-room floor.</p>
+
+            <div class="pillar-proof-list">
+              <div class="pillar-item">
+                <div class="pillar-stat">Narrative Architecture &amp; Brand Voice</div>
+                <p>Shaping complex, technical subject matter into cohesive editorial calendars, flagship films, and a distinct long-term brand voice.</p>
+              </div>
+              <div class="pillar-item">
+                <div class="pillar-stat">Editorial Restraint &amp; Pacing</div>
+                <p>Knowing what earns an audience's attention, how to draw natural candor from experts on camera, and what to leave on the cutting-room floor.</p>
+              </div>
+              <div class="pillar-item">
+                <div class="pillar-stat">Epistemic Curiosity &amp; Rigor</div>
+                <p>Drawn naturally to scientific inquiry, intellectual honesty, and translating nuanced Bayesian thinking without oversimplifying the work.</p>
+              </div>
+            </div>
+
+            <div class="pillar-tags">
+              <span>Narrative Arc</span>
+              <span>Editorial Restraint</span>
+              <span>Talent Coaching</span>
+            </div>
+          </article>
+
+          <!-- PILLAR 02: TECHNICAL FLUENCY (Hero Malachite Teal) -->
+          <article class="pillar-card step-3">
+            <div class="pillar-top">
+              <span class="v3-icon-badge step-3" aria-hidden="true">
+                <svg viewBox="0 0 40 40">
+                  <rect x="8" y="10" width="24" height="16" rx="3.5" fill="none" stroke="#0F2D52" stroke-width="2"/>
+                  <polygon points="18,15 24,18 18,21" fill="#0D9488"/>
+                  <line x1="14" y1="30" x2="26" y2="30" stroke="#0284C7" stroke-width="2" stroke-linecap="round"/>
+                  <line x1="20" y1="26" x2="20" y2="30" stroke="#0284C7" stroke-width="2"/>
+                </svg>
+              </span>
+              <span class="pillar-num">02 / Visual Systems &amp; AI</span>
+            </div>
+
+            <h3>Technical Fluency</h3>
+            <p class="pillar-thesis">Hands-on across 3D, virtual production, live broadcast video, interactive web, and modern AI workflows.</p>
+
+            <div class="pillar-proof-list">
+              <div class="pillar-item">
+                <div class="pillar-stat">3D, Virtual Production &amp; Spatial Media</div>
+                <p>Photorealistic 3D animation, real-time virtual production environments, photogrammetry, digital twins, and geospatial visualization.</p>
+              </div>
+              <div class="pillar-item">
+                <div class="pillar-stat">Cinema, Live Video &amp; Broadcast Systems</div>
+                <p>Field cinematography, multi-camera live event streaming, post-production finishing, and reusable cross-platform motion graphics.</p>
+              </div>
+              <div class="pillar-item">
+                <div class="pillar-stat">Web, Interactive &amp; Modern AI Workflows</div>
+                <p>Frontend web and interactive visualization paired with IP-safe local and cloud AI pipelines that accelerate creative output responsibly.</p>
+              </div>
+            </div>
+
+            <div class="pillar-tags">
+              <span>3D &amp; Virtual Production</span>
+              <span>Live &amp; Cinema Video</span>
+              <span>Interactive &amp; AI</span>
+            </div>
+          </article>
+
+          <!-- PILLAR 03: PROCESS-DRIVEN EXECUTION (Viridian Emerald) -->
+          <article class="pillar-card step-4">
+            <div class="pillar-top">
+              <span class="v3-icon-badge step-4" aria-hidden="true">
+                <svg viewBox="0 0 40 40">
+                  <circle cx="20" cy="20" r="11" fill="none" stroke="#065F46" stroke-width="2"/>
+                  <ellipse cx="20" cy="20" rx="5" ry="11" fill="none" stroke="#10B981" stroke-width="1.6"/>
+                  <line x1="9" y1="20" x2="31" y2="20" stroke="#065F46" stroke-width="1.6"/>
+                </svg>
+              </span>
+              <span class="pillar-num">03 / Systems &amp; Delivery</span>
+            </div>
+
+            <h3>Process-Driven Execution</h3>
+            <p class="pillar-thesis">Turning complex, distributed operations into calm, repeatable creative output.</p>
+
+            <div class="pillar-proof-list">
+              <div class="pillar-item">
+                <div class="pillar-stat">Operational Clarity Before Production</div>
+                <p>Aligning creative calendars with commercial milestones, regulatory guardrails, and regional priorities before a single camera rolls.</p>
+              </div>
+              <div class="pillar-item">
+                <div class="pillar-stat">Distributed Teams &amp; Global Vendors</div>
+                <p>Sourcing, briefing, and directing international crews, freelance specialists, and internal voices across time zones and languages.</p>
+              </div>
+              <div class="pillar-item">
+                <div class="pillar-stat">Field Composure Under Constraints</div>
+                <p>Delivering reliable, high-standard storytelling in remote, fast-moving environments with disciplined logistics, safety rigor, and zero drama.</p>
+              </div>
+            </div>
+
+            <div class="pillar-tags">
+              <span>Scalable Systems</span>
+              <span>Global Coordination</span>
+              <span>Field Discipline</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================================================================
+       BAND 6: FOOTER & DIRECT SUBMISSION LINKS
+       ====================================================================== -->
+  <footer id="contact" class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="eyebrow">Ready to Contribute</div>
+          <h2 class="section-h2" style="margin-bottom:8px;">Let's build KoBold's scientific media engine.</h2>
+          <p class="lead">
+            Chris O'Connell · Victoria, BC · Canada (Remote-Ready) · Extensive International &amp; Remote Field Production Experience
+          </p>
+        </div>
+        <div class="footer-actions">
+          <a href="mailto:ck.oconnell@gmail.com?subject=KoBold%20Metals%20%E2%80%94%20Science%20Media%20Producer" class="btn btn-primary">Email Chris</a>
+          <a href="https://ckoconnell.github.io/" target="_blank" rel="noopener" class="btn">General Portfolio</a>
+          <a href="./assets/Chris_OConnell_Resume_KoBold.pdf" class="btn">Download Resume PDF</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Chris O'Connell · Media Production, Brand Storytelling &amp; Visual Systems</span>
+        <span>Prepared for KoBold Metals · Science Media Producer</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Full-Resolution Cycles Still & 24fps Video Lightbox -->
+  <div id="cyclesLightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Full Resolution Render Preview">
+    <div class="lightbox-inner">
+      <div class="lightbox-bar">
+        <span id="lbTitle">CYCLES RENDER PREVIEW</span>
+        <button id="lbClose" class="lightbox-close">CLOSE [ESC]</button>
+      </div>
+      <img id="lbImg" class="lightbox-media" src="" alt="Full resolution Cycles render" style="display:none;" />
+      <video id="lbVideo" class="lightbox-media" controls autoplay loop playsinline style="display:none;"></video>
+    </div>
+  </div>
+
+</body>
+</html>

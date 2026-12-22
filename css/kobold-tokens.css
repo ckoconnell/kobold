@@ -1,0 +1,47 @@
+/* ==========================================================================
+   KoBold Metals — Mineral Editorial Design Tokens (V5 Teal + Serif Direction)
+   Anchored in Deep Abyssal Navy, Malachite Teal, Cerulean & Mineral Copper.
+   ========================================================================== */
+
+:root {
+  /* Core Mineral Palette */
+  --kb-blue:        #0F2D52;
+  --kb-blue-bright: #0284C7;
+  --kb-cyan:        #38BDF8;
+  --kb-teal:        #0D9488;
+  --kb-teal-bright: #14B8A6;
+  --kb-teal-glow:   #2DD4BF;
+  --kb-teal-deep:   #0F766E;
+  --kb-emerald:     #059669;
+  --kb-copper:      #C67C2B;
+
+  /* Primary Accent Alias (routes site-wide accents cleanly to Teal) */
+  --kb-orange:      #0D9488;
+  --kb-orange-soft: #2DD4BF;
+
+  /* Gradients */
+  --kb-grad-accent: linear-gradient(135deg, #0D9488 0%, #0284C7 100%);
+  --kb-grad-accent-hover: linear-gradient(135deg, #0F766E 0%, #0369A1 100%);
+  --kb-grad-dark-accent: linear-gradient(135deg, #2DD4BF 0%, #38BDF8 100%);
+
+  /* Neutrals */
+  --kb-black:       #000000;
+  --kb-obsidian:    #050C14;
+  --kb-surface-dark:rgba(7, 15, 25, 0.84);
+  --kb-surface-light:#F2F7F8;
+  --kb-white:       #FFFFFF;
+  --kb-text-muted:  #9BB5C9;
+  --kb-hairline:    rgba(20, 184, 166, 0.30);
+  --kb-hairline-dim:rgba(255, 255, 255, 0.14);
+
+  /* Editorial + Geometric Typography */
+  --kb-font-serif:   'Newsreader', Georgia, 'Times New Roman', serif;
+  --kb-font-display: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --kb-font-body:    'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --kb-font-mono:    'IBM Plex Mono', 'Consolas', 'Courier New', monospace;
+
+  /* Geometry & Motion */
+  --kb-radius: 0px;
+  --kb-border: 1px solid var(--kb-hairline);
+  --kb-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
